@@ -59,7 +59,7 @@ PWA that photographs Honduran SAR invoices and extracts their tax data with a vi
 <a href="https://github.com/esdrasclth/remedis"><img src="https://raw.githubusercontent.com/esdrasclth/remedis/main/docs/capturas/panel.png" alt="Remedis"></a>
 <h3><a href="https://github.com/esdrasclth/remedis">Remedis</a></h3>
 Multi-company clinic management: medical records for employees and dependents, appointments, prescriptions, sick leave and a pharmacy with lot-based inventory.<br>
-<sub>Next.js · PostgreSQL · Prisma · Docker</sub> · <a href="https://remedis.brandsofts.com/">live</a>
+<sub>Next.js · PostgreSQL · Prisma · Docker</sub> · <a href="https://remedis.vercel.app/">live</a>
 </td>
 </tr>
 </table>
