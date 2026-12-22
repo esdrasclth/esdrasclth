@@ -69,7 +69,6 @@ Multi-company clinic management: medical records for employees and dependents, a
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | **[EventOS](https://github.com/esdrasclth/event-os)** | Offline-first PWA for event furniture rental: orders, schedule, the day's truck load and Excel/PDF export | React · Vite · Firebase · Workbox |
-| **[Caudal](https://github.com/esdrasclth/caudal)** · [live](https://caudal.brandsofts.com/) | Personal finance: budgets with rollover, multi-currency wallets, debts and shared group expenses | Next.js · Prisma · PostgreSQL |
 | **[Fuelo](https://github.com/esdrasclth/fuelo)** · [live](https://fuelo.brandsofts.com/) | Fuel and vehicle tracking: real economy between full tanks, cost per km and reminders | Next.js · Prisma · PostgreSQL |
 | **[Unfold](https://github.com/esdrasclth/unfold)** · [live](https://unfold.brandsofts.com) | Markdown editor for Windows where the document looks finished while you write it | Tauri · Rust · CodeMirror |
 | **[Bingo](https://github.com/esdrasclth/bingo)** · [live](https://bingo.brandsofts.com/) | Real-time multiplayer bingo: everyone plays from their phone while a shared screen shows the draw | Node.js · Socket.IO · PostgreSQL |
