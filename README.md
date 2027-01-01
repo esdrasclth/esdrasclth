@@ -3,12 +3,13 @@
 # Esdras Clother
 
 **Software for operations teams** — warehouse, manufacturing, maintenance and logistics.
-Founder of [BrandSofts](https://www.brandsofts.com/) · San Pedro Sula, Honduras 🇭🇳
+Founder of [BrandSofts](https://www.brandsofts.com/) · Creator of [Kernova ERP](https://kernova.brandsofts.com) · San Pedro Sula, Honduras 🇭🇳
 
 I build business applications end to end: from the database to the screen the
-operator uses on the shop floor. Most of my work is **TypeScript** — **Next.js**
-and **NestJS** over **PostgreSQL** — plus **VB.NET / WPF** desktop tools that read
-from **JD Edwards World (AS400)** when the data lives in the ERP.
+operator uses on the shop floor. My largest product, **Kernova**, is **C# / .NET 10**,
+**WPF**, **SQL Server** and **Flutter**. My web work is **TypeScript** — **Next.js** and
+**NestJS** over **PostgreSQL** — plus **VB.NET / WPF** tools that read from
+**JD Edwards World (AS400)** when the data lives in the ERP.
 
 [![Website](https://img.shields.io/badge/brandsofts.com-0F172A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.brandsofts.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Esdras_Clother-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esdrasclth/)
@@ -16,6 +17,15 @@ from **JD Edwards World (AS400)** when the data lives in the ERP.
 [![Email](https://img.shields.io/badge/Email-esdras.clother@outlook.com-0078D4?style=flat-square&logo=maildotru&logoColor=white)](mailto:esdras.clother@outlook.com)
 
 <br clear="right">
+
+## ⭐ Kernova ERP
+
+<a href="https://github.com/esdrasclth/kernova-showcase"><img src="https://raw.githubusercontent.com/esdrasclth/kernova-showcase/main/images/dashboard.webp" alt="Kernova ERP dashboard"></a>
+
+An ERP for Honduran businesses: invoicing with local tax rules, inventory, purchasing, banking and
+accounting, with a Windows desktop app and a mobile app that takes orders, collects payments and counts stock even without signal.
+3,600+ automated tests. The code is private; the showcase explains how it is built.<br>
+<sub>C# · .NET 10 · ASP.NET Core · WPF · SQL Server · Flutter</sub> · <a href="https://kernova.brandsofts.com">website</a> · <a href="https://github.com/esdrasclth/kernova-showcase">showcase</a>
 
 ## 🏭 Featured projects
 
@@ -82,6 +92,7 @@ and inventory for manufacturing) and **[Zion Facturación](https://zionfacturaci
 
 **Languages**
 
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![VB.NET](https://img.shields.io/badge/-VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -95,6 +106,7 @@ and inventory for manufacturing) and **[Zion Facturación](https://zionfacturaci
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![PWA](https://img.shields.io/badge/-PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
@@ -102,6 +114,8 @@ and inventory for manufacturing) and **[Zion Facturación](https://zionfacturaci
 
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/-ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=flat-square&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
